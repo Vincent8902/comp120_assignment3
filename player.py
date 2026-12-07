@@ -56,6 +56,7 @@ class Player(GameObject):
         self._x = self.__start_x
 
     # ---- GameObject interface ----
+    # Move the ship by speed and keep it inside the screen
     def update(self):
         self._x += self.__direction * self.__speed
         self._x = max(0, min(self.__canvas_width - self._width, self._x))
